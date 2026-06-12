@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|ARM64">
+      <Configuration>Debug</Configuration>
+      <Platform>ARM64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|ARM64">
+      <Configuration>Release</Configuration>
+      <Platform>ARM64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="TestUnit|x64">
+      <Configuration>TestUnit</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{13bd6b7e-891d-4d3e-9779-f2de13b99844}</ProjectGuid>
+    <RootNamespace>PrinterHubCore</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='TestUnit|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|ARM64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|ARM64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='TestUnit|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|ARM64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|ARM64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectDir)/src/</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='TestUnit|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectDir)/src/</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|ARM64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectDir)src;$(ProjectDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|ARM64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="src\Controller\Business\FirmwareManager.h" />
+    <ClInclude Include="src\Controller\Business\PrinterService.h" />
+    <ClInclude Include="src\Controller\Commands\AddFirmwareCommand.h" />
+    <ClInclude Include="src\Controller\Commands\UpdatePrinterCommand.h" />
+    <ClInclude Include="src\core\define.h" />
+    <ClInclude Include="src\core\PrinterHubContext.h" />
+    <ClInclude Include="src\core\Repository.h" />
+    <ClInclude Include="src\core\FirmwareCatalog.h" />
+    <ClInclude Include="src\core\ICommandBase.h" />
+    <ClInclude Include="src\core\ISortStrategy.h" />
+    <ClInclude Include="src\domain\Enum\Brand.h" />
+    <ClInclude Include="src\domain\Enum\PrinterStatus.h" />
+    <ClInclude Include="src\domain\Enum\Priority.h" />
+    <ClInclude Include="src\domain\Enum\UpgradeTask.h" />
+    <ClInclude Include="src\domain\Firmware\FirmwarePackage.h" />
+    <ClInclude Include="src\core\EventBus.h" />
+    <ClInclude Include="src\domain\Firmware\UpgradeTask.h" />
+    <ClInclude Include="src\domain\IBaseEntity.h" />
+    <ClInclude Include="src\domain\Printer\SortByPurchaseDate.h" />
+    <ClInclude Include="src\domain\Printer\SortByStatus.h" />
+    <ClInclude Include="src\domain\Printer\SortByModelName.h" />
+    <ClInclude Include="src\domain\Printer\SortByWarranty.h" />
+    <ClInclude Include="src\domain\Printer\SortByBrandName.h" />
+    <ClInclude Include="src\domain\Printer\StateHandle\ActiveState.h" />
+    <ClInclude Include="src\domain\Printer\StateHandle\InServiceState.h" />
+    <ClInclude Include="src\domain\Printer\StateHandle\IPrinterStateState.h" />
+    <ClInclude Include="src\domain\Printer\StateHandle\RetiredState.h" />
+    <ClInclude Include="src\domain\Ticket\MaintenanceTicket.h" />
+    <ClInclude Include="src\io\FirmwareLog.h" />
+    <ClInclude Include="src\Controller\Business\FirmwareQueue.h" />
+    <ClInclude Include="src\Controller\Business\TicketService.h" />
+    <ClInclude Include="src\Controller\Commands\AddPrinterCommand.h" />
+    <ClInclude Include="src\Controller\Commands\DeletePrinterCommand.h" />
+    <ClInclude Include="src\Controller\Commands\UndoRedoManager.h" />
+    <ClInclude Include="src\Controller\Commands\UpdateFirmwareCommand.h" />
+    <ClInclude Include="src\Controller\EventWrappers\DefinedEvent.h" />
+    <ClInclude Include="src\Controller\EventWrappers\TestEvent.h" />
+    <ClInclude Include="src\core\CoreConfig.h" />
+    <ClInclude Include="src\core\Utils.h" />
+    <ClInclude Include="src\domain\Printer\Printer.h" />
+    <ClInclude Include="src\io\FileReader.h" />
+    <ClInclude Include="src\io\FileWriter.h" />
+    <ClInclude Include="src\io\IFileFormatter.h" />
+    <ClInclude Include="src\io\IFileParser.h" />
+    <ClInclude Include="src\io\PrinterFormatter.h" />
+    <ClInclude Include="src\io\PrinterParser.h" />
+    <ClInclude Include="src\Controller\Business\PrinterManager.h" />
+    <ClInclude Include="src\core_pch.h" />
+    <ClInclude Include="src\worker\AsyncTask.h" />
+    <ClInclude Include="src\worker\LoadWorker.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\Controller\Business\FirmwareManager.cpp" />
+    <ClCompile Include="src\Controller\Business\PrinterService.cpp" />
+    <ClCompile Include="src\Controller\Commands\AddFirmwareCommand.cpp" />
+    <ClCompile Include="src\Controller\Commands\UpdatePrinterCommand.cpp" />
+    <ClCompile Include="src\core\FirmwareCatalog.cpp" />
+    <ClCompile Include="src\core\PrinterHubContext.cpp" />
+    <ClCompile Include="src\domain\Enum\Brand.cpp" />
+    <ClCompile Include="src\domain\Firmware\FirmwarePackage.cpp" />
+    <ClCompile Include="src\core\Utils.cpp" />
+    <ClCompile Include="src\domain\Printer\Printer.cpp" />
+    <ClCompile Include="src\domain\Printer\SortByPurchaseDate.cpp" />
+    <ClCompile Include="src\domain\Printer\SortByStatus.cpp" />
+    <ClCompile Include="src\domain\Printer\SortByModelName.cpp" />
+    <ClCompile Include="src\domain\Printer\SortByWarranty.cpp" />
+    <ClCompile Include="src\domain\Printer\SortByBrandName.cpp" />
+    <ClCompile Include="src\domain\Printer\StateHandle\ActiveState.cpp" />
+    <ClCompile Include="src\domain\Printer\StateHandle\InServiceState.cpp" />
+    <ClCompile Include="src\domain\Printer\StateHandle\RetiredState.cpp" />
+    <ClCompile Include="src\domain\Ticket\MaintenanceTicket.cpp" />
+    <ClCompile Include="src\io\FirmwareLog.cpp" />
+    <ClCompile Include="src\io\PrinterFormatter.cpp" />
+    <ClCompile Include="src\io\PrinterParser.cpp" />
+    <ClCompile Include="src\Controller\Business\FirmwareQueue.cpp" />
+    <ClCompile Include="src\Controller\Business\PrinterManager.cpp" />
+    <ClCompile Include="src\Controller\Business\TicketService.cpp" />
+    <ClCompile Include="src\Controller\Commands\AddPrinterCommand.cpp" />
+    <ClCompile Include="src\Controller\Commands\DeletePrinterCommand.cpp" />
+    <ClCompile Include="src\Controller\Commands\UndoRedoManager.cpp" />
+    <ClCompile Include="src\Controller\Commands\UpdateFirmwareCommand.cpp" />
+    <ClCompile Include="src\worker\LoadWorker.cpp" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
